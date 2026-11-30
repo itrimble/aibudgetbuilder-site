@@ -360,7 +360,7 @@
     "spec_unverified": [
       "cooling"
     ],
-    "spec_note": "NVIDIA page: 32 GB GDDR7, Slot '2-Slot', Total Graphics Power 575 W, Supplementary Power Connectors '4x PCIe 8-pin cables (adapter in box) OR 1x 600 W PCIe Gen 5 cable'; Blackwell architecture. The same page also says to leave room for a 3-slot (61 mm) card, so the 2-slot figure is NVIDIA's own wording for the Founders Edition. Cooling not stated on the page text I read. Specs are NVIDIA's reference/Founders Edition design; partner cards differ in slot width, cooling and power connectors. ",
+    "spec_note": "NVIDIA page: 32 GB GDDR7, Slot '2-Slot', Total Graphics Power 575 W, Supplementary Power Connectors '4x PCIe 8-pin cables (adapter in box) OR 1x 600 W PCIe Gen 5 cable'; Blackwell architecture. The same page also says to leave room for a 3-slot (61 mm) card, so the 2-slot figure is NVIDIA's own wording for the Founders Edition. Cooling not stated on the page text we read. Specs are NVIDIA's reference/Founders Edition design; partner cards differ in slot width, cooling and power connectors. ",
     "bandwidth_gbs": 1792,
     "bandwidth_source_url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
     "bandwidth_checked_on": "2026-11-05",
@@ -851,7 +851,7 @@
     "checked_on": "2026-11-05",
     "image_query": "Radeon RX 7600 XT 16GB",
     "brand": "amd",
-    "rocm_hint": "RX 7600 XT is not in the ROCm system-requirements table I opened; Vulkan works in llama.cpp.",
+    "rocm_hint": "RX 7600 XT is not in the ROCm system-requirements table we opened; Vulkan works in llama.cpp.",
     "spec_source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html",
     "spec_checked_on": "2026-11-03",
     "spec_verified": [
@@ -1028,7 +1028,7 @@
       "cooling",
       "arch"
     ],
-    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 220 W, Additional Power Connector 2x8-Pin, Slots not shown on the page I read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
+    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 220 W, Additional Power Connector 2x8-Pin, Slots not shown on the page we read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
     "bandwidth_gbs": 640,
     "bandwidth_source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
     "bandwidth_checked_on": "2026-11-05",
@@ -1069,7 +1069,7 @@
       "cooling",
       "arch"
     ],
-    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 304 W, Additional Power Connector 2x8-Pin, Slots not shown on the page I read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
+    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 304 W, Additional Power Connector 2x8-Pin, Slots not shown on the page we read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
     "bandwidth_gbs": 640,
     "bandwidth_source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
     "bandwidth_checked_on": "2026-11-05",
@@ -1110,7 +1110,7 @@
       "arch",
       "tdp_w"
     ],
-    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 160 W, Additional Power Connector 1x8-Pin, Slots not shown on the page I read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
+    "spec_note": "AMD page: Max Memory Size 16 GB, Typical Board Power 160 W, Additional Power Connector 1x8-Pin, Slots not shown on the page we read, so slot_width is unverified. Specs are AMD's reference page; partner cards differ in slot width, cooling and connectors. AMD's page does not state cooling, and architecture was not read from the page. Minimum-PSU and board power are AMD reference figures. ",
     "bandwidth_gbs": 320,
     "bandwidth_source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
     "bandwidth_checked_on": "2026-11-05",
@@ -1896,7 +1896,7 @@
     "spec_unverified": [
       "cooling"
     ],
-    "spec_note": "NVIDIA page: 96 GB GDDR7 ECC, Max Power 600 W, dual slot, Blackwell. Cooling and connector not found in the text I read. NVIDIA RTX PRO Blackwell quick start guide (r18, 2026-03-17): the supply cables per card are 4 PCIe 8-pin into NVIDIA's adapter and one 16-pin on the card. NVIDIA lists the 6000 Workstation Edition cooling as \"double flow through\" (fans); entered as active, not counted as verified.",
+    "spec_note": "NVIDIA page: 96 GB GDDR7 ECC, Max Power 600 W, dual slot, Blackwell. Cooling and connector not found in the text we read. NVIDIA RTX PRO Blackwell quick start guide (r18, 2026-03-17): the supply cables per card are 4 PCIe 8-pin into NVIDIA's adapter and one 16-pin on the card. NVIDIA lists the 6000 Workstation Edition cooling as \"double flow through\" (fans); entered as active, not counted as verified.",
     "bandwidth_gbs": 1792,
     "bandwidth_source_url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/",
     "bandwidth_checked_on": "2026-11-05",
@@ -1939,7 +1939,7 @@
       "slot_width"
     ],
     "spec_note": "Intel specifications page (read via WebFetch; Intel returns 403 to curl): 16 GB GDDR6, Graphics Card Power 225 W. Power connectors, form factor, slot width and cooling were absent from the page. Intel support article: Arc A770 Limited Edition, 225 W, one 8-pin plus one 6-pin, both required. Slot width (2) and cooling (two fans) come from review and parts-list sites, not Intel, so they are not counted as verified.",
-    "sycl": "llama.cpp README lists a SYCL backend for Intel GPUs and Vulkan for any GPU; I did not run either.",
+    "sycl": "llama.cpp README lists a SYCL backend for Intel GPUs and Vulkan for any GPU; We did not run either.",
     "bandwidth_gbs": 560,
     "bandwidth_source_url": "https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html",
     "bandwidth_checked_on": "2026-11-05",
@@ -2231,7 +2231,7 @@
     "spec_unverified": [
       "cooling"
     ],
-    "spec_note": "NVIDIA A10 datasheet: 24 GB GDDR6, Max TDP 150 W, Form factor 1-slot FHFL, Power Connector PEX 8-pin, Ampere. Cooling not given in the text I read. Cooling is entered as passive from dealer listings (one says \"passive: requires directed chassis airflow\"); NVIDIA's datasheet read here has no cooling line, so it is not counted as verified.",
+    "spec_note": "NVIDIA A10 datasheet: 24 GB GDDR6, Max TDP 150 W, Form factor 1-slot FHFL, Power Connector PEX 8-pin, Ampere. Cooling not given in the text we read. Cooling is entered as passive from dealer listings (one says \"passive: requires directed chassis airflow\"); NVIDIA's datasheet read here has no cooling line, so it is not counted as verified.",
     "bandwidth_gbs": 600,
     "bandwidth_source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a10/pdf/datasheet-new/nvidia-a10-datasheet.pdf",
     "bandwidth_checked_on": "2026-11-05",

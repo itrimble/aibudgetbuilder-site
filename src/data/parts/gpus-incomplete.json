@@ -73,7 +73,7 @@
     "spec_unverified": [
       "arch"
     ],
-    "spec_note": "AMD page: Dedicated Memory 64 GB, Cooling Passive, Double Slot, Form Factor Servers. TDP and power connectors not found in the page text I read, so tdp_w is left null. ROCm table lists MI210. AMD MI210 brochure (amd.com): full-height full-length dual slot, passively cooled, 300 W TDP (EPS12V, 8-pin). Still no US price found: a tracker showed it sold out."
+    "spec_note": "AMD page: Dedicated Memory 64 GB, Cooling Passive, Double Slot, Form Factor Servers. TDP and power connectors not found in the page text we read, so tdp_w is left null. ROCm table lists MI210. AMD MI210 brochure (amd.com): full-height full-length dual slot, passively cooled, 300 W TDP (EPS12V, 8-pin). Still no US price found: a tracker showed it sold out."
   },
   {
     "id": "quadro-rtx-6000",
@@ -94,7 +94,7 @@
     "price_low": null,
     "price_high": null,
     "price_basis": null,
-    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before I could read other price pages.",
+    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before we could read other price pages.",
     "source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/quadro-rtx-6000-us-nvidia-704093-r4-web.pdf",
     "checked_on": "2026-11-03",
     "image_query": "NVIDIA Quadro RTX 6000 24GB",
@@ -131,7 +131,7 @@
     "price_low": null,
     "price_high": null,
     "price_basis": null,
-    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before I could read other price pages.",
+    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before we could read other price pages.",
     "source_url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4500/",
     "checked_on": "2026-11-03",
     "image_query": "NVIDIA RTX PRO 4500 Blackwell 32GB",
@@ -168,7 +168,7 @@
     "price_low": null,
     "price_high": null,
     "price_basis": null,
-    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before I could read other price pages.",
+    "note": "No price: eBay blocks automated access (robots.txt and 403) and my Firecrawl credits ran out before we could read other price pages.",
     "source_url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4000/",
     "checked_on": "2026-11-03",
     "image_query": "NVIDIA RTX PRO 4000 Blackwell 24GB",

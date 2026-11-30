@@ -39,7 +39,7 @@
     "Forum excerpts (excerpt only, not primary): mixed TCC and WDDM GPUs break WSL2/Docker GPU visibility; one poster says it works when the WDDM card gets the lower driver index. Treat as anecdotal.",
     "Tesla cards have no display output: you need a second GPU or iGPU for the monitor.",
     "Windows Vulkan on Strix Halo: a LM Studio bug report (issue 1048, Oct 2025, excerpt only) described Vulkan runtime not using the GPU on gfx1151 in one version; driver and runtime versions matter.",
-    "WSL2 GPU passthrough: not verified from a primary page in this run. NVIDIA CUDA-on-WSL is widely used, but I did not read NVIDIA's doc."
+    "WSL2 GPU passthrough: not verified from a primary page in this run. NVIDIA CUDA-on-WSL is widely used, but we did not read NVIDIA's doc."
    ],
    "sources": [
     {
@@ -550,7 +550,7 @@
    "linux": {
     "status": "not researched",
     "backend": null,
-    "note": "An unofficial Linux port for Apple silicon exists; we did not research its GPU compute support, so we make no claim. One author documents an eGPU on an Apple-silicon MacBook under Linux with a private patched kernel; see the Budget eGPU section. That is not stock support."
+    "note": "An unofficial Linux port for Apple silicon exists; We did not research its GPU compute support, so we make no claim. One author documents an eGPU on an Apple-silicon MacBook under Linux with a private patched kernel; see the Budget eGPU section. That is not stock support."
    },
    "macos": {
     "status": "works",
@@ -602,7 +602,7 @@
   }
  ],
  "mac_memory": {
-  "default_gpu_share": "About 75% of unified memory on higher-memory Apple silicon Macs (from third-party blog excerpts; 0 means 'use default'). Implies roughly 96 GB usable on a 128 GB machine, 48 GB on 64 GB. Smaller-RAM Macs may get a smaller share; not verified. Apple has no page I read that states this.",
+  "default_gpu_share": "About 75% of unified memory on higher-memory Apple silicon Macs (from third-party blog excerpts; 0 means 'use default'). Implies roughly 96 GB usable on a 128 GB machine, 48 GB on 64 GB. Smaller-RAM Macs may get a smaller share; not verified. Apple has no page we read that states this.",
   "how_to_raise": "sudo sysctl iogpu.wired_limit_mb=<MB> (e.g. 57344 for ~56 GB on a 64 GB Mac per Reddit excerpt; 61440 for 60 GB per Medium excerpt). Resets on reboot; persist with a LaunchDaemon that runs sysctl at load (Medium excerpt) or /etc/sysctl.conf (one blog says SIP may block it; unverified). Leave several GB for macOS. Set to 0 to restore default.",
   "source": "https://stencel.io/posts/apple-silicon-limitations-with-usage-on-local-llm%20.html (excerpt only); https://medium.com/@se.mehmet.baykar/increase-vram-on-apple-silicon-for-local-llms-1b35c453b165 (excerpt only); https://www.reddit.com/r/LocalLLaMA/comments/186phti/m1m2m3_increase_vram_allocation_with_sudo_sysctl/ (excerpt only)"
  },

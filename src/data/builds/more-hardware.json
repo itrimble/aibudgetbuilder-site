@@ -372,7 +372,7 @@
    "measured": [
     "Pi 500+ with a Radeon RX 7900 XT over OCuLink (llama-bench, Vulkan): Llama 3.2 3B Q4_K_M 108.58 tok/s, Qwen2.5 14B Q4_K_M 7.16 tok/s, whole system about 315 to 330 W (Geerling, Sep 2025, read in full).",
     "CM5 with an RTX 4090, llama.cpp Vulkan: Qwen3 30B less than 5% slower than a 265K desktop; small models and an AMD R9700 did much worse (Geerling, Dec 2025, read in full; the charts were not readable as text).",
-    "Four RTX A5000 on a Pi: Llama 3 70B 11.83 tok/s against 12 on an Intel server, a GitHub user's report relayed by Geerling; we did not open the original."
+    "Four RTX A5000 on a Pi: Llama 3 70B 11.83 tok/s against 12 on an Intel server, a GitHub user's report relayed by Geerling; We did not open the original."
    ],
    "watts": "315 to 330 W whole system with a 7900 XT",
    "catches": [
@@ -979,7 +979,7 @@
    {
     "name": "Effect on LOAD time, prompt processing and generation once resident in VRAM",
     "bandwidth": "n/a",
-    "notes": "GENERATION: link barely matters if the model fits in VRAM. Geerling 4090 Qwen3 32B-class Q4 tg 41.05 (x1) vs 42.51 desktop (-3.4%, as cited by ComputingForGeeks). zephel01 (note.com, EXCERPT) cites 5-17% steady-state loss on USB4 and ~1.5-3% on OCuLink from other measurements, with a 3090 example 96 to 79.5 tok/s on Llama 3.1 8B; the 'small models lose more' pattern is plausible but I did not open the underlying source. Next Tech and AI: RX 6800 over USB4 got 44 tok/s on Qwen3 14B Q4_K_M vs 40 in a tower (excerpt). PROMPT PROCESSING: also link-insensitive when fully resident; link-bound only when layers/experts are offloaded to system RAM: gpt-oss-120b with 12 of 36 layers on GPU, pp 140 tok/s over TB3 x4 vs 304 over PCIe3 x16 (-54%), tg 2.27 vs 2.33 (egpu.io posts as quoted by ComputingForGeeks; the egpu.io thread itself mentions the benchmark but I did not see the 140/304 table). Kimono Oyaji (READ): pp on qwen3:8b 4.9GB: RX 9060 XT over Thunderbolt 2,045 tok/s vs RTX 5060 Ti on OCuLink 3,316 vs iGPU 1,217 (different GPUs, so not link-only); 1.2GB llama3.2:1b was 299 tok/s on TB but 10,668 after moving the same 9060 XT to OCuLink (author notes OS/model storage also changed, so not proof). LOAD TIME: arithmetic floors from localaimaster (27B Q4_K_M 16.2 GB: >=2.1 s on 7.88 GB/s, >=4.1 s on 4 GB/s; 70B 39 GB: ~5 s vs ~10 s), explicitly 'not measurements'. Measured OCuLink load qwen3:8b 4.9GB: 2.22 / 1.91 / 1.91 s (9060 XT), 5.22 / 2.31 / 2.32 s (5060 Ti) (Kimono Oyaji). I found NO clean measured TB-vs-OCuLink load-time table for the same card. Lane-count sweeps x1/x4/x8/x16 for llama.cpp with the model fully resident: only the Geerling x1 vs x16 result found.",
+    "notes": "GENERATION: link barely matters if the model fits in VRAM. Geerling 4090 Qwen3 32B-class Q4 tg 41.05 (x1) vs 42.51 desktop (-3.4%, as cited by ComputingForGeeks). zephel01 (note.com, EXCERPT) cites 5-17% steady-state loss on USB4 and ~1.5-3% on OCuLink from other measurements, with a 3090 example 96 to 79.5 tok/s on Llama 3.1 8B; the 'small models lose more' pattern is plausible but we did not open the underlying source. Next Tech and AI: RX 6800 over USB4 got 44 tok/s on Qwen3 14B Q4_K_M vs 40 in a tower (excerpt). PROMPT PROCESSING: also link-insensitive when fully resident; link-bound only when layers/experts are offloaded to system RAM: gpt-oss-120b with 12 of 36 layers on GPU, pp 140 tok/s over TB3 x4 vs 304 over PCIe3 x16 (-54%), tg 2.27 vs 2.33 (egpu.io posts as quoted by ComputingForGeeks; the egpu.io thread itself mentions the benchmark but we did not see the 140/304 table). Kimono Oyaji (READ): pp on qwen3:8b 4.9GB: RX 9060 XT over Thunderbolt 2,045 tok/s vs RTX 5060 Ti on OCuLink 3,316 vs iGPU 1,217 (different GPUs, so not link-only); 1.2GB llama3.2:1b was 299 tok/s on TB but 10,668 after moving the same 9060 XT to OCuLink (author notes OS/model storage also changed, so not proof). LOAD TIME: arithmetic floors from localaimaster (27B Q4_K_M 16.2 GB: >=2.1 s on 7.88 GB/s, >=4.1 s on 4 GB/s; 70B 39 GB: ~5 s vs ~10 s), explicitly 'not measurements'. Measured OCuLink load qwen3:8b 4.9GB: 2.22 / 1.91 / 1.91 s (9060 XT), 5.22 / 2.31 / 2.32 s (5060 Ti) (Kimono Oyaji). We found NO clean measured TB-vs-OCuLink load-time table for the same card. Lane-count sweeps x1/x4/x8/x16 for llama.cpp with the model fully resident: only the Geerling x1 vs x16 result found.",
     "sources": [
      {
       "label": "Kimono Oyaji's Lab: same GPU, TB vs OCuLink",
@@ -1109,7 +1109,7 @@
     "price_basis": "Amazon listing 'Price: 119 USD'",
     "link_type": "Proprietary PCIe x8 connection; only for Beelink GTi12 / GTi14 mini PCs",
     "needs_psu": "No: built-in 600 W PSU",
-    "notes": "Not usable with other hosts. Alex Ziskind video (excerpt) compared a Beelink eGPU machine with a GMKtec; I did not read it.",
+    "notes": "Not usable with other hosts. Alex Ziskind video (excerpt) compared a Beelink eGPU machine with a GMKtec; We did not read it.",
     "sources": [
      {
       "label": "Amazon Beelink EX",
@@ -1146,7 +1146,7 @@
    {
     "card": "RTX 5060 Ti 16GB",
     "host": "Ryzen AI Max+ 395 mini PC (Strix Halo) via OCuLink",
-    "result": "qwen3:8b (4.9GB), llama.cpp: pp 3,316 tok/s (prompt processing only; generation figure not in the text I read)",
+    "result": "qwen3:8b (4.9GB), llama.cpp: pp 3,316 tok/s (prompt processing only; generation figure not in the text we read)",
     "author": "Kimono Oyaji",
     "source": {
      "label": "kimono-oyaji.com",
@@ -1376,7 +1376,7 @@
    "Blackwell (RTX 50xx) over USB-C eGPU is flagged as problematic on the Debian wiki, while Warren runs a 5060 Ti on USB4 successfully (on a patched kernel); mixed evidence, test before promising.",
    "ROCm does not work on PCIe-tunnelled AMD GPUs (no atomics, Debian wiki), so Vulkan is the AMD path over USB4/TB; Warren also used Vulkan.",
    "Backend/driver penalty is as large as the link penalty in some reports: Warren's Arc Pro B60 got 3 tok/s on a 27B and 20 on a 7B on Vulkan, whereas the public llama.cpp Vulkan scoreboard has the B60 at ~68.6 tok/s on that 7B. His 5060 Ti: 78 tok/s Vulkan vs scoreboard 93.5, 95 on his own CUDA run.",
-   "Noise/heat: not measured by any source I read; open-frame docks (DEG1) have no case fans, GPU fans only. Not found.",
+   "Noise/heat: not measured by any source we read; open-frame docks (DEG1) have no case fans, GPU fans only. Not found.",
    "Resizable BAR and BIOS MMIO windows: two 16 GB cards at once needed a PFMMIO BIOS change on a GPD Win Max 2 (README); a 24 GB card needed hpmmiosize=512M in pgaleone's kernel line."
   ],
   "not_found": [

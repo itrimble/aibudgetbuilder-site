@@ -123,7 +123,7 @@
    "stated_vram",
    "upstream model licences"
   ],
-  "note": "API says apache-2.0 for this repo; the pipeline also uses a multi-view diffusion UNet (diffusion_pytorch_model.bin) whose upstream licence I did not check. instant_mesh_base.ckpt etc. exist as alternatives. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
+  "note": "API says apache-2.0 for this repo; the pipeline also uses a multi-view diffusion UNet (diffusion_pytorch_model.bin) whose upstream licence we did not check. instant_mesh_base.ckpt etc. exist as alternatives. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
  },
  {
   "id": "stable-audio-open-1-0",
@@ -294,7 +294,7 @@
    "stated_vram",
    "other required components"
   ],
-  "note": "Metadata says license apache-2.0 but license_name 'stable-audio-community' with a LICENSE file; conflicting, so marked unclear. I did not read the LICENSE. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
+  "note": "Metadata says license apache-2.0 but license_name 'stable-audio-community' with a LICENSE file; conflicting, so marked unclear. We did not read the LICENSE. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
  },
  {
   "id": "kokoro-82m",
@@ -399,7 +399,7 @@
    "stated_vram",
    "base-model licence"
   ],
-  "note": "API says apache-2.0; I did not verify whether upstream base-model terms apply. Repo also contains 41 GB of training artefacts (optimizer.bin, fsdp .bin) excluded. Gated (auto). API safetensors dtype counts (whole repo metadata): {'F32': 3782986752}. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
+  "note": "API says apache-2.0; We did not verify whether upstream base-model terms apply. Repo also contains 41 GB of training artefacts (optimizer.bin, fsdp .bin) excluded. Gated (auto). API safetensors dtype counts (whole repo metadata): {'F32': 3782986752}. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
  },
  {
   "id": "dia-1-6b",
@@ -785,7 +785,7 @@
    "licence restrictions not fully reviewed",
    "params_b taken from repo name/filename, not a card statement"
   ],
-  "note": "Licence 'other' (LTX-Video Open Weights License; file read, grant is royalty-free but I did not review every restriction). Repo is a multi-version dump of 225 GB; 13B variants are 15.7-28.6 GB each (ltxv-13b-0.9.8-dev 28.58 GB, fp8 15.69 GB). API safetensors dtype counts (whole repo metadata): {'F32': 1923385472}. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
+  "note": "Licence 'other' (LTX-Video Open Weights License; file read, grant is royalty-free but we did not review every restriction). Repo is a multi-version dump of 225 GB; 13B variants are 15.7-28.6 GB each (ltxv-13b-0.9.8-dev 28.58 GB, fp8 15.69 GB). API safetensors dtype counts (whole repo metadata): {'F32': 1923385472}. weights_gb = sum of the file sizes selected for the default inference bundle (see weights_format); NOT a VRAM figure."
  },
  {
   "id": "hunyuanvideo",

@@ -2422,7 +2422,7 @@
   "source_url": "https://huggingface.co/inclusionAI/Ring-flash-2.0",
   "checked_on": "2026-11-04",
   "unverified": [
-   "context_len (config.json says 32768; 128K not confirmed on the card text I read)",
+   "context_len (config.json says 32768; 128K not confirmed on the card text we read)",
    "released is HF repo createdAt, not an official launch date",
    "tasks are editorial tags"
   ],
