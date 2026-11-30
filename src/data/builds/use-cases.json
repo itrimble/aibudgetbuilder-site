@@ -1,6 +1,6 @@
 {
   "researched_on": "2026-11-05",
-  "method_note": "Every source below was seen as an Exa search-result excerpt (highlights). I did not open any page in full, did not run yt-dlp, and did not open any Reddit thread directly. Reddit content was seen only through third-party mirrors/summaries. So no entry is higher than 'search excerpt only' unless it is a forum/community thread whose text was quoted in the excerpt, marked 'thread excerpt'. VRAM figures are what the sources state; where a source gave none, vram_gb is null. Prices are snapshots from the source date, not current.",
+  "method_note": "Every source below was seen as an Exa search-result excerpt (highlights). We did not open any page in full, did not run yt-dlp, and did not open any Reddit thread directly. Reddit content was seen only through third-party mirrors/summaries. So no entry is higher than 'search excerpt only' unless it is a forum/community thread whose text was quoted in the excerpt, marked 'thread excerpt'. VRAM figures are what the sources state; where a source gave none, vram_gb is null. Prices are snapshots from the source date, not current.",
   "use_cases": [
     {
       "name": "Home Assistant local voice assistant",
@@ -623,7 +623,7 @@
       "hardware_reported": [
         "9x P106-100 for $35 (headline of Tom's Hardware Italy forum post, 2026-10-12)"
       ],
-      "cost_reported": "$35 total per the headline; I could not read the body",
+      "cost_reported": "$35 total per the headline; we could not read the body",
       "confidence": "search excerpt only",
       "sources": [
         {
@@ -792,7 +792,7 @@
     {
       "platform": "Reddit (r/LocalLLaMA, r/LocalLLM, r/homelab, r/selfhosted, r/StableDiffusion, r/comfyui, r/MachineLearning)",
       "result": "excerpts only",
-      "note": "I did not open any reddit.com thread. Content came from third-party mirrors/summaries (reddit.sentinel-team.org snapshots, tokenfeed.ai, bittide.aicompass.dev, marvin-42 insights, a French news article citing an r/LocalLLM post). r/StableDiffusion, r/comfyui and r/MachineLearning produced no usable thread excerpt in my searches. Dates for mirror posts are snapshot dates."
+      "note": "we did not open any reddit.com thread. Content came from third-party mirrors/summaries (reddit.sentinel-team.org snapshots, tokenfeed.ai, bittide.aicompass.dev, marvin-42 insights, a French news article citing an r/LocalLLM post). r/StableDiffusion, r/comfyui and r/MachineLearning produced no usable thread excerpt in my searches. Dates for mirror posts are snapshot dates."
     },
     {
       "platform": "YouTube",

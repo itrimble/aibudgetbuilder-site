@@ -30,7 +30,7 @@
      "licence": "apache-2.0",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan)",
      "multi_gpu_split_ok": true,
-     "notes": "Architecture qwen3_next (Jan 2026). Active-parameter count not shown on the page I opened. llama.cpp support for qwen3_next not verified by me. Ranked first as the newest dedicated Qwen coder that fits 128 GB. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
+     "notes": "Architecture qwen3_next (Jan 2026). Active-parameter count not shown on the page we opened. llama.cpp support for qwen3_next not verified by me. Ranked first as the newest dedicated Qwen coder that fits 128 GB. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
      "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
      "checked_on": "2026-11-03"
     },
@@ -110,7 +110,7 @@
      "licence": "apache-2.0",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan)",
      "multi_gpu_split_ok": true,
-     "notes": "Long-standing local autocomplete staple (Sep 2024). FIM is normally used with the base model / GGUF builds; I only opened the Instruct page so FIM support is from general knowledge, not verified here. Fits one P40. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
+     "notes": "Long-standing local autocomplete staple (Sep 2024). FIM is normally used with the base model / GGUF builds; we only opened the Instruct page so FIM support is from general knowledge, not verified here. Fits one P40. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
      "source_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
      "checked_on": "2026-11-03"
     },
@@ -175,7 +175,7 @@
      "licence": "other (Qwen custom; read the licence before commercial use)",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan)",
      "multi_gpu_split_ok": true,
-     "notes": "180B total, architecture qwen4_exp (Aug 2026). Active params not shown on page. Q4 ~110 GB so it needs the 128+ GB tier. GGUF repos tagged llama-cpp exist (SC117/..., agentionai/...; seen in search, not opened) but I did not verify mainline llama.cpp support. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
+     "notes": "180B total, architecture qwen4_exp (Aug 2026). Active params not shown on page. Q4 ~110 GB so it needs the 128+ GB tier. GGUF repos tagged llama-cpp exist (SC117/..., agentionai/...; seen in search, not opened) but we did not verify mainline llama.cpp support. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
      "source_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
      "checked_on": "2026-11-03"
     },
@@ -190,7 +190,7 @@
      "licence": "mit",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan) (unsloth GGUF repo exists; not confirmed to load on every backend)",
      "multi_gpu_split_ok": true,
-     "notes": "Oct 2026, trending. Active-parameter count not shown on the page I opened. Realistically at the very top of a 256 GB build, with heavy quality loss at that bit-width and slow prompt processing on old cards. Opened: unsloth GGUF page too (https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF).",
+     "notes": "Oct 2026, trending. Active-parameter count not shown on the page we opened. Realistically at the very top of a 256 GB build, with heavy quality loss at that bit-width and slow prompt processing on old cards. Opened: unsloth GGUF page too (https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF).",
      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
      "checked_on": "2026-11-03"
     },
@@ -270,7 +270,7 @@
      "licence": "apache-2.0",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan)",
      "multi_gpu_split_ok": true,
-     "notes": "Dense multimodal; context length not verified on the page I opened. Use quantised KV cache (q8_0) in llama.cpp for long documents (general knowledge). Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
+     "notes": "Dense multimodal; context length not verified on the page we opened. Use quantised KV cache (q8_0) in llama.cpp for long documents (general knowledge). Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
      "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
      "checked_on": "2026-11-03"
     },
@@ -990,7 +990,7 @@
      "licence": "licence not shown on page",
      "backends": "llama.cpp (CUDA / ROCm / Vulkan)",
      "multi_gpu_split_ok": true,
-     "notes": "Translation-specific model (task tag: translation), Dec 2025 update. The only dedicated translator I could verify. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
+     "notes": "Translation-specific model (task tag: translation), Dec 2025 update. The only dedicated translator we could verify. Dense/MoE layer split across GPUs is supported by llama.cpp; Pascal (P40) lacks fast fp16 so prefer llama.cpp over vLLM there (general knowledge, not from the page).",
      "source_url": "https://huggingface.co/tencent/Hunyuan-MT-7B",
      "checked_on": "2026-11-03"
     },
