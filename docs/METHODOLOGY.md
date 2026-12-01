@@ -125,24 +125,18 @@ Generated 2026-12-01 by `npm run methodology`. Do not edit between the markers: 
 | Images | 3 free-licence, 12 missing | Missing parts show an icon tile |
 | Presets, PC profiles | 5, 5 | |
 
-**Source tiers across priced records:** A: 27, C: 26, unknown: 40. Oldest check date 2026-11-03, newest 2026-11-05. Next price refresh due by **2026-11-17** (14-day rule).
+**Source tiers across priced records:** A: 27, C: 23, unknown: 43. Oldest check date 2026-11-03, newest 2026-12-01. Next price refresh due by **2026-11-17** (14-day rule).
 
 **Card specs checked against the maker (field level):** 259 verified, 68 not verified, across 55 cards. Each card shows its own list.
 
-**Audit result:** 0 errors, 140 warnings, 179 info records. No errors, so the data may ship. Warnings are published below.
+**Audit result:** 0 errors, 134 warnings, 179 info records. No errors, so the data may ship. Warnings are published below.
 
 ### Open warnings (known gaps, shown honestly)
 
-- **R04** `gpu:tesla-p40`: Price checked 26 days ago.
-- **R04** `gpu:instinct-mi50-32`: Price checked 26 days ago.
 - **R04** `gpu:radeon-pro-v620`: Price checked 26 days ago.
-- **R04** `gpu:rtx-3090`: Price checked 26 days ago.
 - **R04** `gpu:rx-6600xt`: Price checked 28 days ago.
 - **R04** `gpu:v100-32-sxm2`: Price checked 26 days ago.
-- **R04** `gpu:v100-32-pcie`: Price checked 26 days ago.
 - **R04** `gpu:rtx-3060-12`: Price checked 28 days ago.
-- **R04** `gpu:rtx-5090`: Price checked 26 days ago.
-- **R04** `gpu:rtx-5080`: Price checked 26 days ago.
 - **R04** `gpu:rtx-5070-ti`: Price checked 26 days ago.
 - **R04** `gpu:rtx-5060-ti-16gb`: Price checked 26 days ago.
 - **R04** `gpu:rtx-4090`: Price checked 26 days ago.
