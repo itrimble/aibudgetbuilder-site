@@ -125,20 +125,17 @@ Generated 2026-12-02 by `npm run methodology`. Do not edit between the markers: 
 | Images | 3 free-licence, 12 missing | Missing parts show an icon tile |
 | Presets, PC profiles | 5, 5 | |
 
-**Source tiers across priced records:** A: 27, C: 26, unknown: 40. Oldest check date 2026-11-03, newest 2026-11-05. Next price refresh due by **2026-11-17** (14-day rule).
+**Source tiers across priced records:** A: 27, C: 26, unknown: 40. Oldest check date 2026-11-03, newest 2026-12-02. Next price refresh due by **2026-11-17** (14-day rule).
 
 **Card specs checked against the maker (field level):** 259 verified, 68 not verified, across 55 cards. Each card shows its own list.
 
-**Audit result:** 0 errors, 140 warnings, 179 info records. No errors, so the data may ship. Warnings are published below.
+**Audit result:** 0 errors, 134 warnings, 179 info records. No errors, so the data may ship. Warnings are published below.
 
 ### Open warnings (known gaps, shown honestly)
 
-- **R04** `gpu:tesla-p40`: Price checked 27 days ago.
-- **R04** `gpu:instinct-mi50-32`: Price checked 27 days ago.
 - **R04** `gpu:radeon-pro-v620`: Price checked 27 days ago.
 - **R04** `gpu:rtx-3090`: Price checked 27 days ago.
 - **R04** `gpu:rx-6600xt`: Price checked 29 days ago.
-- **R04** `gpu:v100-32-sxm2`: Price checked 27 days ago.
 - **R04** `gpu:v100-32-pcie`: Price checked 27 days ago.
 - **R04** `gpu:rtx-3060-12`: Price checked 29 days ago.
 - **R04** `gpu:rtx-5090`: Price checked 27 days ago.
@@ -179,15 +176,11 @@ Generated 2026-12-02 by `npm run methodology`. Do not edit between the markers: 
 - **R04** `gpu:nvidia-a100-80gb-pcie`: Price checked 27 days ago.
 - **R04** `gpu:rtx-pro-5000-blackwell`: Price checked 27 days ago.
 - **R04** `gpu:rtx-pro-6000-blackwell`: Price checked 27 days ago.
-- **R04** `gpu:arc-a770-16gb`: Price checked 27 days ago.
-- **R04** `gpu:arc-b580`: Price checked 27 days ago.
 - **R04** `gpu:tesla-p100-16gb`: Price checked 27 days ago.
 - **R04** `gpu:v100-16-pcie`: Price checked 27 days ago.
 - **R04** `gpu:tesla-t4`: Price checked 27 days ago.
 - **R04** `gpu:nvidia-a30`: Price checked 27 days ago.
 - **R04** `gpu:nvidia-l4`: Price checked 27 days ago.
-- **R04** `gpu:nvidia-a10`: Price checked 27 days ago.
-- **R04** `gpu:nvidia-a2`: Price checked 27 days ago.
 - **R04** `board:asrock-romed8-2t`: Price checked 29 days ago.
 - **R04** `board:asus-b250-mining-expert`: Price checked 29 days ago.
 - **R04** `board:gigabyte-mz32-ar0`: Price checked 28 days ago.
@@ -273,6 +266,7 @@ Generated 2026-12-02 by `npm run methodology`. Do not edit between the markers: 
 - **R41** `gpu:rtx-3090-ti`: Bandwidth rests on weaker evidence: third-party page (not the maker).
 - **R41** `gpu:rtx-6000-ada`: Bandwidth rests on weaker evidence: maker page, seen as a search excerpt.
 - **R41** `gpu:rtx-5000-ada`: Bandwidth rests on weaker evidence: maker page, seen as a search excerpt.
+- **R37** `gpu:nvidia-a2`: The note quotes $1500, $1750 but the range is $449.99 to $530, and the note does not say why.
 
 ### Numbers the site uses
 
