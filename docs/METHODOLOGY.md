@@ -129,7 +129,7 @@ Generated 2026-12-31 by `npm run methodology`. Do not edit between the markers: 
 
 **Card specs checked against the maker (field level):** 259 verified, 68 not verified, across 55 cards. Each card shows its own list.
 
-**Audit result:** 103 errors, 31 warnings, 179 info records. **Do not ship while there are errors.**
+**Audit result:** 103 errors, 30 warnings, 179 info records. **Do not ship while there are errors.**
 
 ### Open warnings (known gaps, shown honestly)
 
@@ -163,7 +163,6 @@ Generated 2026-12-31 by `npm run methodology`. Do not edit between the markers: 
 - **R41** `gpu:rtx-3090-ti`: Bandwidth rests on weaker evidence: third-party page (not the maker).
 - **R41** `gpu:rtx-6000-ada`: Bandwidth rests on weaker evidence: maker page, seen as a search excerpt.
 - **R41** `gpu:rtx-5000-ada`: Bandwidth rests on weaker evidence: maker page, seen as a search excerpt.
-- **R37** `gpu:v100-16-pcie`: The note quotes $849 but the range is $400 to $500, and the note does not say why.
 
 ### Numbers the site uses
 
