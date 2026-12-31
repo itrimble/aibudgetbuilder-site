@@ -2048,7 +2048,7 @@
     "price_low": 400,
     "price_high": 500,
     "price_basis": "used",
-    "note": "Price 2026-12-31: used eBay asking prices, shipping included, on sharpest.ai (19 listings; the ten cheapest run $400 to $500, read Dec 30); new cards start at $849. rackbites.com (Dec 30) shows a lower $258 low end for its V100 16GB group, which may mix card types, so the sources disagree and we show the higher range.",
+    "note": "Price 2026-12-31: used eBay asking prices, shipping included, on sharpest.ai (19 listings; the ten cheapest run $400 to $500, read Dec 30); a new card asks $849, ignored here as it is not part of the used range. rackbites.com (Dec 30) shows a lower $258 low end for its V100 16GB group, which may mix card types, so the sources disagree and we show the higher range.",
     "source_url": "https://sharpest.ai/gpus/tesla-v100-16gb",
     "checked_on": "2026-12-31",
     "image_query": "NVIDIA Tesla V100 16GB (PCIe card)",
